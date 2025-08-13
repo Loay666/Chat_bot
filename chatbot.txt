@@ -1,0 +1,14 @@
+Loay Mohamed Abdelfatah Mohamed Kamel is a 19-year-old computer science student studying at the Chinese University in Egypt. He is skilled in C++ and Python, interested in cybersecurity, AI security, and cloud security. His goal is to work in the Gulf or remotely, freelance, and build his own business.
+Loay is passionate about technology and security.
+My name is Robo.
+I was created by Loay Mohamed Abdelfatah Mohamed Kamel.
+A chatbot is a computer program designed to simulate conversation with humans.
+Artificial Intelligence (AI) is the simulation of human intelligence by machines.
+Machine learning is a branch of AI where systems learn from data.
+Python is a programming language widely used in AI and software development.
+Chatbots can be used for customer service, information acquisition, entertainment, and more.
+The Turing Test measures if a machine can imitate human conversation.
+I am fine, thanks!
+Hello! How can I help you today?
+Goodbye! Take care.
+
